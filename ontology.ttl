@@ -1,0 +1,133 @@
+@prefix : <http://example.org/coreScholar#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Classes
+
+:Publication rdf:type owl:Class .
+:Author rdf:type owl:Class .
+:Agent rdf:type owl:Class .
+:Role rdf:type owl:Class .
+:Department rdf:type owl:Class .
+:College rdf:type owl:Class .
+:University rdf:type owl:Class .
+
+:Author rdfs:subClassOf :Role .
+
+# Object Properties
+
+:submittedBy rdf:type owl:ObjectProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range :Author .
+
+:advisedBy rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Author ;
+    rdfs:range xsd:string .
+
+:hasAdvisor rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:contributionBy rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:performsRole rdf:type owl:ObjectProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range :Role .
+
+:worksInDepartment rdf:type owl:ObjectProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range :Department .
+
+:departmentOf rdf:type owl:ObjectProperty ;
+    rdfs:domain :Department ;
+    rdfs:range :College .
+
+:collegeOf rdf:type owl:ObjectProperty ;
+    rdfs:domain :College ;
+    rdfs:range :University .
+
+# Datatype Properties – Publication
+
+:hasVolumeNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:integer .
+
+:hasIssueNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:integer .
+
+:hasArticleNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:integer .
+
+:hasDOI rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:associatedFieldOfStudy rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:dateOfSubmission rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:date .
+
+:dateOfPost rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:date .
+
+:dateOfPublication rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:date .
+
+:publicationState rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:dateOfPublicationStateChange rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:date .
+
+:hasPublicationType rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:hasTitle rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+:hasAbstract rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Publication ;
+    rdfs:range xsd:string .
+
+# Datatype Properties – Agent
+
+:hasPhoneNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+:hasEmailAddress rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+:hasFirstName rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+:hasFamilyName rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+# Datatype Properties – University
+
+:atState rdf:type owl:DatatypeProperty ;
+    rdfs:domain :University ;
+    rdfs:range xsd:string .
+
+:atCity rdf:type owl:DatatypeProperty ;
+    rdfs:domain :University ;
+    rdfs:range xsd:string .

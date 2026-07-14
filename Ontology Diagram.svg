@@ -1,0 +1,1202 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4618pt" height="320pt" viewBox="0.00 0.00 4618.41 320.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 316)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-316 4614.41,-316 4614.41,4 -4,4"></polygon>
+<!-- b1_sk_0 -->
+<g id="node1" class="node">
+<title>b1_sk_0</title>
+<g id="a_node1"><a xlink:href="http://example.org/coreScholar#Publication" xlink:title="http://example.org/coreScholar#Publication">
+<defs>
+<linearGradient id="l_0" gradientUnits="userSpaceOnUse" x1="1399.82" y1="-156" x2="1469.59" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_0)" stroke="none" points="1399.82,-144.6 1399.82,-167.4 1469.59,-167.4 1469.59,-144.6 1399.82,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="1399.82,-144.6 1399.82,-167.4 1469.59,-167.4 1469.59,-144.6 1399.82,-144.6"></polygon>
+<text text-anchor="start" x="1402.82" y="-151.8" font-family="Times,serif" font-size="14.00">Publication</text>
+<polygon fill="none" stroke="black" points="1399.82,-121.8 1399.82,-144.6 1431.19,-144.6 1431.19,-121.8 1399.82,-121.8"></polygon>
+<text text-anchor="start" x="1403.85" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1431.19,-121.8 1431.19,-144.6 1469.59,-144.6 1469.59,-121.8 1431.19,-121.8"></polygon>
+<text text-anchor="start" x="1435.22" y="-129" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_1 -->
+<g id="node2" class="node">
+<title>b1_sk_1</title>
+<g id="a_node2"><a xlink:href="http://example.org/coreScholar#Author" xlink:title="http://example.org/coreScholar#Author">
+<defs>
+<linearGradient id="l_1" gradientUnits="userSpaceOnUse" x1="2853.88" y1="-156" x2="2919.53" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_1)" stroke="none" points="2853.88,-144.6 2853.88,-167.4 2919.53,-167.4 2919.53,-144.6 2853.88,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="2853.88,-144.6 2853.88,-167.4 2919.53,-167.4 2919.53,-144.6 2853.88,-144.6"></polygon>
+<text text-anchor="start" x="2866.87" y="-151.8" font-family="Times,serif" font-size="14.00">Author</text>
+<polygon fill="none" stroke="black" points="2853.88,-121.8 2853.88,-144.6 2883.19,-144.6 2883.19,-121.8 2853.88,-121.8"></polygon>
+<text text-anchor="start" x="2856.88" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2883.19,-121.8 2883.19,-144.6 2919.53,-144.6 2919.53,-121.8 2883.19,-121.8"></polygon>
+<text text-anchor="start" x="2886.19" y="-129" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_3 -->
+<g id="node4" class="node">
+<title>b1_sk_3</title>
+<g id="a_node4"><a xlink:href="http://example.org/coreScholar#Role" xlink:title="http://example.org/coreScholar#Role">
+<defs>
+<linearGradient id="l_2" gradientUnits="userSpaceOnUse" x1="2955.88" y1="-38.2" x2="3021.53" y2="-38.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_2)" stroke="none" points="2955.88,-26.8 2955.88,-49.6 3021.53,-49.6 3021.53,-26.8 2955.88,-26.8"></polygon>
+<polygon fill="none" stroke="black" points="2955.88,-26.8 2955.88,-49.6 3021.53,-49.6 3021.53,-26.8 2955.88,-26.8"></polygon>
+<text text-anchor="start" x="2975.48" y="-34" font-family="Times,serif" font-size="14.00">Role</text>
+<polygon fill="none" stroke="black" points="2955.88,-4 2955.88,-26.8 2985.19,-26.8 2985.19,-4 2955.88,-4"></polygon>
+<text text-anchor="start" x="2958.88" y="-12.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2985.19,-4 2985.19,-26.8 3021.53,-26.8 3021.53,-4 2985.19,-4"></polygon>
+<text text-anchor="start" x="2988.19" y="-11.2" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_1&#45;&gt;b1_sk_3 -->
+<g id="edge1" class="edge">
+<title>b1_sk_1-&gt;b1_sk_3</title>
+<g id="a_edge1"><a xlink:title="subClassOf">
+<path fill="none" stroke="#a6cee3" d="M2903.39,-117.91C2913.12,-103.68 2926.03,-86.01 2939.15,-71.6 2942.32,-68.11 2945.75,-64.62 2949.27,-61.21"></path>
+<polygon fill="#a6cee3" stroke="#a6cee3" points="2951.56,-63.86 2956.48,-54.48 2946.78,-58.74 2951.56,-63.86"></polygon>
+</a>
+</g>
+<g id="a_edge1-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#subClassOf" xlink:title="subClassOf">
+<text text-anchor="middle" x="2971.42" y="-75.8" font-family="Times,serif" font-size="14.00">subClassOf</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_2 -->
+<g id="node3" class="node">
+<title>b1_sk_2</title>
+<g id="a_node3"><a xlink:href="http://example.org/coreScholar#Agent" xlink:title="http://example.org/coreScholar#Agent">
+<defs>
+<linearGradient id="l_3" gradientUnits="userSpaceOnUse" x1="3412.88" y1="-38.2" x2="3478.53" y2="-38.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_3)" stroke="none" points="3412.88,-26.8 3412.88,-49.6 3478.53,-49.6 3478.53,-26.8 3412.88,-26.8"></polygon>
+<polygon fill="none" stroke="black" points="3412.88,-26.8 3412.88,-49.6 3478.53,-49.6 3478.53,-26.8 3412.88,-26.8"></polygon>
+<text text-anchor="start" x="3428.6" y="-34" font-family="Times,serif" font-size="14.00">Agent</text>
+<polygon fill="none" stroke="black" points="3412.88,-4 3412.88,-26.8 3442.19,-26.8 3442.19,-4 3412.88,-4"></polygon>
+<text text-anchor="start" x="3415.88" y="-12.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3442.19,-4 3442.19,-26.8 3478.53,-26.8 3478.53,-4 3442.19,-4"></polygon>
+<text text-anchor="start" x="3445.19" y="-11.2" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_4 -->
+<g id="node5" class="node">
+<title>b1_sk_4</title>
+<g id="a_node5"><a xlink:href="http://example.org/coreScholar#Department" xlink:title="http://example.org/coreScholar#Department">
+<defs>
+<linearGradient id="l_4" gradientUnits="userSpaceOnUse" x1="3911.66" y1="-38.2" x2="3983.75" y2="-38.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_4)" stroke="none" points="3911.66,-26.8 3911.66,-49.6 3983.75,-49.6 3983.75,-26.8 3911.66,-26.8"></polygon>
+<polygon fill="none" stroke="black" points="3911.66,-26.8 3911.66,-49.6 3983.75,-49.6 3983.75,-26.8 3911.66,-26.8"></polygon>
+<text text-anchor="start" x="3914.66" y="-34" font-family="Times,serif" font-size="14.00">Department</text>
+<polygon fill="none" stroke="black" points="3911.66,-4 3911.66,-26.8 3944.19,-26.8 3944.19,-4 3911.66,-4"></polygon>
+<text text-anchor="start" x="3916.27" y="-12.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3944.19,-4 3944.19,-26.8 3983.75,-26.8 3983.75,-4 3944.19,-4"></polygon>
+<text text-anchor="start" x="3948.8" y="-11.2" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_5 -->
+<g id="node6" class="node">
+<title>b1_sk_5</title>
+<g id="a_node6"><a xlink:href="http://example.org/coreScholar#College" xlink:title="http://example.org/coreScholar#College">
+<defs>
+<linearGradient id="l_5" gradientUnits="userSpaceOnUse" x1="4104.88" y1="-38.2" x2="4170.53" y2="-38.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_5)" stroke="none" points="4104.88,-26.8 4104.88,-49.6 4170.53,-49.6 4170.53,-26.8 4104.88,-26.8"></polygon>
+<polygon fill="none" stroke="black" points="4104.88,-26.8 4104.88,-49.6 4170.53,-49.6 4170.53,-26.8 4104.88,-26.8"></polygon>
+<text text-anchor="start" x="4115.93" y="-34" font-family="Times,serif" font-size="14.00">College</text>
+<polygon fill="none" stroke="black" points="4104.88,-4 4104.88,-26.8 4134.19,-26.8 4134.19,-4 4104.88,-4"></polygon>
+<text text-anchor="start" x="4107.88" y="-12.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4134.19,-4 4134.19,-26.8 4170.53,-26.8 4170.53,-4 4134.19,-4"></polygon>
+<text text-anchor="start" x="4137.19" y="-11.2" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_6 -->
+<g id="node7" class="node">
+<title>b1_sk_6</title>
+<g id="a_node7"><a xlink:href="http://example.org/coreScholar#University" xlink:title="http://example.org/coreScholar#University">
+<defs>
+<linearGradient id="l_6" gradientUnits="userSpaceOnUse" x1="4320.88" y1="-38.2" x2="4386.53" y2="-38.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_6)" stroke="none" points="4320.88,-26.8 4320.88,-49.6 4386.53,-49.6 4386.53,-26.8 4320.88,-26.8"></polygon>
+<polygon fill="none" stroke="black" points="4320.88,-26.8 4320.88,-49.6 4386.53,-49.6 4386.53,-26.8 4320.88,-26.8"></polygon>
+<text text-anchor="start" x="4324.15" y="-34" font-family="Times,serif" font-size="14.00">University</text>
+<polygon fill="none" stroke="black" points="4320.88,-4 4320.88,-26.8 4350.19,-26.8 4350.19,-4 4320.88,-4"></polygon>
+<text text-anchor="start" x="4323.88" y="-12.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4350.19,-4 4350.19,-26.8 4386.53,-26.8 4386.53,-4 4350.19,-4"></polygon>
+<text text-anchor="start" x="4353.19" y="-11.2" font-family="Times,serif" font-size="14.00">Class</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_7 -->
+<g id="node8" class="node">
+<title>b1_sk_7</title>
+<g id="a_node8"><a xlink:href="http://example.org/coreScholar#submittedBy" xlink:title="http://example.org/coreScholar#submittedBy">
+<defs>
+<linearGradient id="l_7" gradientUnits="userSpaceOnUse" x1="2699.28" y1="-285.2" x2="2820.13" y2="-285.2">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_7)" stroke="none" points="2699.28,-273.8 2699.28,-296.6 2820.13,-296.6 2820.13,-273.8 2699.28,-273.8"></polygon>
+<polygon fill="none" stroke="black" points="2699.28,-273.8 2699.28,-296.6 2820.13,-296.6 2820.13,-273.8 2699.28,-273.8"></polygon>
+<text text-anchor="start" x="2723.92" y="-281" font-family="Times,serif" font-size="14.00">submittedBy</text>
+<polygon fill="none" stroke="black" points="2699.28,-251 2699.28,-273.8 2728.6,-273.8 2728.6,-251 2699.28,-251"></polygon>
+<text text-anchor="start" x="2702.28" y="-259.2" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2728.6,-251 2728.6,-273.8 2820.13,-273.8 2820.13,-251 2728.6,-251"></polygon>
+<text text-anchor="start" x="2731.6" y="-258.2" font-family="Times,serif" font-size="14.00">ObjectProperty</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_7&#45;&gt;b1_sk_0 -->
+<g id="edge2" class="edge">
+<title>b1_sk_7-&gt;b1_sk_0</title>
+<g id="a_edge2"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M2711.67,-247.05C2702.26,-242.74 2692.32,-238.67 2682.7,-235.6 2595.1,-207.59 2570.12,-210.98 2478.7,-200.8 2101.16,-158.76 1643.12,-148.56 1488.57,-146.24"></path>
+<polygon fill="#000000" stroke="#000000" points="1488.68,-142.74 1478.63,-146.1 1488.57,-149.74 1488.68,-142.74"></polygon>
+</a>
+</g>
+<g id="a_edge2-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="2634.61" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_7&#45;&gt;b1_sk_1 -->
+<g id="edge29" class="edge">
+<title>b1_sk_7-&gt;b1_sk_1</title>
+<g id="a_edge29"><a xlink:title="range">
+<path fill="none" stroke="#000000" d="M2785.4,-247.06C2804.86,-227.58 2831.75,-200.64 2852.94,-179.42"></path>
+<polygon fill="#000000" stroke="#000000" points="2855.38,-181.92 2859.97,-172.37 2850.43,-176.98 2855.38,-181.92"></polygon>
+</a>
+</g>
+<g id="a_edge29-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#range" xlink:title="range">
+<text text-anchor="middle" x="2846.35" y="-205" font-family="Times,serif" font-size="14.00">range</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_8 -->
+<g id="node9" class="node">
+<title>b1_sk_8</title>
+<g id="a_node9"><a xlink:href="http://example.org/coreScholar#advisedBy" xlink:title="http://example.org/coreScholar#advisedBy">
+<defs>
+<linearGradient id="l_8" gradientUnits="userSpaceOnUse" x1="2854" y1="-296.6" x2="2997.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_8)" stroke="none" points="2854,-285.2 2854,-308 2997.41,-308 2997.41,-285.2 2854,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="2854,-285.2 2854,-308 2997.41,-308 2997.41,-285.2 2854,-285.2"></polygon>
+<text text-anchor="start" x="2896.15" y="-292.4" font-family="Times,serif" font-size="14.00">advisedBy</text>
+<polygon fill="none" stroke="black" points="2854,-262.4 2854,-285.2 2892.66,-285.2 2892.66,-262.4 2854,-262.4"></polygon>
+<text text-anchor="start" x="2861.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2892.66,-262.4 2892.66,-285.2 2997.41,-285.2 2997.41,-262.4 2892.66,-262.4"></polygon>
+<text text-anchor="start" x="2895.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="2854,-239.6 2854,-262.4 2892.66,-262.4 2892.66,-239.6 2854,-239.6"></polygon>
+<text text-anchor="start" x="2857" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2892.66,-239.6 2892.66,-262.4 2997.41,-262.4 2997.41,-239.6 2892.66,-239.6"></polygon>
+<text text-anchor="start" x="2929.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_8&#45;&gt;b1_sk_1 -->
+<g id="edge3" class="edge">
+<title>b1_sk_8-&gt;b1_sk_1</title>
+<g id="a_edge3"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M2914.32,-235.67C2909.12,-218.7 2902.98,-198.68 2897.81,-181.83"></path>
+<polygon fill="#000000" stroke="#000000" points="2901.3,-181.26 2895.02,-172.72 2894.61,-183.31 2901.3,-181.26"></polygon>
+</a>
+</g>
+<g id="a_edge3-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="2929.54" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_9 -->
+<g id="node10" class="node">
+<title>b1_sk_9</title>
+<g id="a_node10"><a xlink:href="http://example.org/coreScholar#hasAdvisor" xlink:title="http://example.org/coreScholar#hasAdvisor">
+<defs>
+<linearGradient id="l_9" gradientUnits="userSpaceOnUse" x1="1991" y1="-296.6" x2="2134.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_9)" stroke="none" points="1991,-285.2 1991,-308 2134.41,-308 2134.41,-285.2 1991,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1991,-285.2 1991,-308 2134.41,-308 2134.41,-285.2 1991,-285.2"></polygon>
+<text text-anchor="start" x="2030.82" y="-292.4" font-family="Times,serif" font-size="14.00">hasAdvisor</text>
+<polygon fill="none" stroke="black" points="1991,-262.4 1991,-285.2 2029.66,-285.2 2029.66,-262.4 1991,-262.4"></polygon>
+<text text-anchor="start" x="1998.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2029.66,-262.4 2029.66,-285.2 2134.41,-285.2 2134.41,-262.4 2029.66,-262.4"></polygon>
+<text text-anchor="start" x="2032.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1991,-239.6 1991,-262.4 2029.66,-262.4 2029.66,-239.6 1991,-239.6"></polygon>
+<text text-anchor="start" x="1994" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2029.66,-239.6 2029.66,-262.4 2134.41,-262.4 2134.41,-239.6 2029.66,-239.6"></polygon>
+<text text-anchor="start" x="2066.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_9&#45;&gt;b1_sk_0 -->
+<g id="edge4" class="edge">
+<title>b1_sk_9-&gt;b1_sk_0</title>
+<g id="a_edge4"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1983.36,-238.35C1980.46,-237.38 1977.56,-236.46 1974.7,-235.6 1801.47,-183.71 1587.45,-159.24 1488.97,-150.09"></path>
+<polygon fill="#000000" stroke="#000000" points="1489.32,-146.61 1479.05,-149.19 1488.69,-153.58 1489.32,-146.61"></polygon>
+</a>
+</g>
+<g id="a_edge4-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1923.94" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_10 -->
+<g id="node11" class="node">
+<title>b1_sk_10</title>
+<g id="a_node11"><a xlink:href="http://example.org/coreScholar#contributionBy" xlink:title="http://example.org/coreScholar#contributionBy">
+<defs>
+<linearGradient id="l_10" gradientUnits="userSpaceOnUse" x1="2168" y1="-296.6" x2="2311.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_10)" stroke="none" points="2168,-285.2 2168,-308 2311.41,-308 2311.41,-285.2 2168,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="2168,-285.2 2168,-308 2311.41,-308 2311.41,-285.2 2168,-285.2"></polygon>
+<text text-anchor="start" x="2197.32" y="-292.4" font-family="Times,serif" font-size="14.00">contributionBy</text>
+<polygon fill="none" stroke="black" points="2168,-262.4 2168,-285.2 2206.66,-285.2 2206.66,-262.4 2168,-262.4"></polygon>
+<text text-anchor="start" x="2175.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2206.66,-262.4 2206.66,-285.2 2311.41,-285.2 2311.41,-262.4 2206.66,-262.4"></polygon>
+<text text-anchor="start" x="2209.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="2168,-239.6 2168,-262.4 2206.66,-262.4 2206.66,-239.6 2168,-239.6"></polygon>
+<text text-anchor="start" x="2171" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2206.66,-239.6 2206.66,-262.4 2311.41,-262.4 2311.41,-239.6 2206.66,-239.6"></polygon>
+<text text-anchor="start" x="2243.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_10&#45;&gt;b1_sk_0 -->
+<g id="edge5" class="edge">
+<title>b1_sk_10-&gt;b1_sk_0</title>
+<g id="a_edge5"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M2160.38,-238.3C2157.47,-237.34 2154.57,-236.44 2151.7,-235.6 1911.38,-165.23 1609.93,-149.88 1488.77,-146.53"></path>
+<polygon fill="#000000" stroke="#000000" points="1488.88,-143.03 1478.79,-146.28 1488.7,-150.03 1488.88,-143.03"></polygon>
+</a>
+</g>
+<g id="a_edge5-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="2097.06" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_11 -->
+<g id="node12" class="node">
+<title>b1_sk_11</title>
+<g id="a_node12"><a xlink:href="http://example.org/coreScholar#performsRole" xlink:title="http://example.org/coreScholar#performsRole">
+<defs>
+<linearGradient id="l_11" gradientUnits="userSpaceOnUse" x1="3131.28" y1="-156" x2="3252.13" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_11)" stroke="none" points="3131.28,-144.6 3131.28,-167.4 3252.13,-167.4 3252.13,-144.6 3131.28,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="3131.28,-144.6 3131.28,-167.4 3252.13,-167.4 3252.13,-144.6 3131.28,-144.6"></polygon>
+<text text-anchor="start" x="3153.21" y="-151.8" font-family="Times,serif" font-size="14.00">performsRole</text>
+<polygon fill="none" stroke="black" points="3131.28,-121.8 3131.28,-144.6 3160.6,-144.6 3160.6,-121.8 3131.28,-121.8"></polygon>
+<text text-anchor="start" x="3134.28" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3160.6,-121.8 3160.6,-144.6 3252.13,-144.6 3252.13,-121.8 3160.6,-121.8"></polygon>
+<text text-anchor="start" x="3163.6" y="-129" font-family="Times,serif" font-size="14.00">ObjectProperty</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_11&#45;&gt;b1_sk_2 -->
+<g id="edge6" class="edge">
+<title>b1_sk_11-&gt;b1_sk_2</title>
+<g id="a_edge6"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3244.2,-117.96C3252.38,-114.04 3260.76,-110.08 3268.7,-106.4 3311.05,-86.78 3359.5,-65.33 3395,-49.8"></path>
+<polygon fill="#000000" stroke="#000000" points="3395.96,-53.2 3403.73,-45.99 3393.16,-46.78 3395.96,-53.2"></polygon>
+</a>
+</g>
+<g id="a_edge6-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3362.37" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_11&#45;&gt;b1_sk_3 -->
+<g id="edge30" class="edge">
+<title>b1_sk_11-&gt;b1_sk_3</title>
+<g id="a_edge30"><a xlink:title="range">
+<path fill="none" stroke="#000000" d="M3150.1,-117.88C3127.16,-103.88 3098.06,-86.45 3071.7,-71.6 3061.38,-65.78 3050.22,-59.73 3039.53,-54.06"></path>
+<polygon fill="#000000" stroke="#000000" points="3041.29,-51.03 3030.81,-49.45 3038.02,-57.22 3041.29,-51.03"></polygon>
+</a>
+</g>
+<g id="a_edge30-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#range" xlink:title="range">
+<text text-anchor="middle" x="3113.84" y="-75.8" font-family="Times,serif" font-size="14.00">range</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_12 -->
+<g id="node13" class="node">
+<title>b1_sk_12</title>
+<g id="a_node13"><a xlink:href="http://example.org/coreScholar#worksInDepartment" xlink:title="http://example.org/coreScholar#worksInDepartment">
+<defs>
+<linearGradient id="l_12" gradientUnits="userSpaceOnUse" x1="3817.28" y1="-156" x2="3938.13" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_12)" stroke="none" points="3817.28,-144.6 3817.28,-167.4 3938.13,-167.4 3938.13,-144.6 3817.28,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="3817.28,-144.6 3817.28,-167.4 3938.13,-167.4 3938.13,-144.6 3817.28,-144.6"></polygon>
+<text text-anchor="start" x="3821.72" y="-151.8" font-family="Times,serif" font-size="14.00">worksInDepartment</text>
+<polygon fill="none" stroke="black" points="3817.28,-121.8 3817.28,-144.6 3846.6,-144.6 3846.6,-121.8 3817.28,-121.8"></polygon>
+<text text-anchor="start" x="3820.28" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3846.6,-121.8 3846.6,-144.6 3938.13,-144.6 3938.13,-121.8 3846.6,-121.8"></polygon>
+<text text-anchor="start" x="3849.6" y="-129" font-family="Times,serif" font-size="14.00">ObjectProperty</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_12&#45;&gt;b1_sk_2 -->
+<g id="edge7" class="edge">
+<title>b1_sk_12-&gt;b1_sk_2</title>
+<g id="a_edge7"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3828.72,-117.85C3819.56,-113.64 3809.96,-109.61 3800.7,-106.4 3695.91,-70.04 3567.72,-46.56 3497.63,-35.41"></path>
+<polygon fill="#000000" stroke="#000000" points="3498.39,-31.99 3487.97,-33.9 3497.31,-38.91 3498.39,-31.99"></polygon>
+</a>
+</g>
+<g id="a_edge7-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3755.35" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_12&#45;&gt;b1_sk_4 -->
+<g id="edge31" class="edge">
+<title>b1_sk_12-&gt;b1_sk_4</title>
+<g id="a_edge31"><a xlink:title="range">
+<path fill="none" stroke="#000000" d="M3893.24,-117.9C3903.03,-101.71 3915.79,-80.59 3926.5,-62.87"></path>
+<polygon fill="#000000" stroke="#000000" points="3929.25,-65.09 3931.43,-54.72 3923.26,-61.47 3929.25,-65.09"></polygon>
+</a>
+</g>
+<g id="a_edge31-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#range" xlink:title="range">
+<text text-anchor="middle" x="3936.58" y="-75.8" font-family="Times,serif" font-size="14.00">range</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_13 -->
+<g id="node14" class="node">
+<title>b1_sk_13</title>
+<g id="a_node14"><a xlink:href="http://example.org/coreScholar#departmentOf" xlink:title="http://example.org/coreScholar#departmentOf">
+<defs>
+<linearGradient id="l_13" gradientUnits="userSpaceOnUse" x1="3972.28" y1="-156" x2="4093.13" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_13)" stroke="none" points="3972.28,-144.6 3972.28,-167.4 4093.13,-167.4 4093.13,-144.6 3972.28,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="3972.28,-144.6 3972.28,-167.4 4093.13,-167.4 4093.13,-144.6 3972.28,-144.6"></polygon>
+<text text-anchor="start" x="3993.83" y="-151.8" font-family="Times,serif" font-size="14.00">departmentOf</text>
+<polygon fill="none" stroke="black" points="3972.28,-121.8 3972.28,-144.6 4001.6,-144.6 4001.6,-121.8 3972.28,-121.8"></polygon>
+<text text-anchor="start" x="3975.28" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4001.6,-121.8 4001.6,-144.6 4093.13,-144.6 4093.13,-121.8 4001.6,-121.8"></polygon>
+<text text-anchor="start" x="4004.6" y="-129" font-family="Times,serif" font-size="14.00">ObjectProperty</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_13&#45;&gt;b1_sk_4 -->
+<g id="edge8" class="edge">
+<title>b1_sk_13-&gt;b1_sk_4</title>
+<g id="a_edge8"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M4013.84,-117.9C4001.84,-101.56 3986.17,-80.2 3973.09,-62.38"></path>
+<polygon fill="#000000" stroke="#000000" points="3976.15,-60.64 3967.41,-54.65 3970.51,-64.78 3976.15,-60.64"></polygon>
+</a>
+</g>
+<g id="a_edge8-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="4011.2" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_13&#45;&gt;b1_sk_5 -->
+<g id="edge32" class="edge">
+<title>b1_sk_13-&gt;b1_sk_5</title>
+<g id="a_edge32"><a xlink:title="range">
+<path fill="none" stroke="#000000" d="M4056.01,-117.9C4070.96,-101.41 4090.55,-79.81 4106.79,-61.89"></path>
+<polygon fill="#000000" stroke="#000000" points="4109.32,-64.31 4113.45,-54.55 4104.14,-59.61 4109.32,-64.31"></polygon>
+</a>
+</g>
+<g id="a_edge32-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#range" xlink:title="range">
+<text text-anchor="middle" x="4113.24" y="-75.8" font-family="Times,serif" font-size="14.00">range</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_14 -->
+<g id="node15" class="node">
+<title>b1_sk_14</title>
+<g id="a_node15"><a xlink:href="http://example.org/coreScholar#collegeOf" xlink:title="http://example.org/coreScholar#collegeOf">
+<defs>
+<linearGradient id="l_14" gradientUnits="userSpaceOnUse" x1="4127.28" y1="-156" x2="4248.13" y2="-156">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_14)" stroke="none" points="4127.28,-144.6 4127.28,-167.4 4248.13,-167.4 4248.13,-144.6 4127.28,-144.6"></polygon>
+<polygon fill="none" stroke="black" points="4127.28,-144.6 4127.28,-167.4 4248.13,-167.4 4248.13,-144.6 4127.28,-144.6"></polygon>
+<text text-anchor="start" x="4160.11" y="-151.8" font-family="Times,serif" font-size="14.00">collegeOf</text>
+<polygon fill="none" stroke="black" points="4127.28,-121.8 4127.28,-144.6 4156.6,-144.6 4156.6,-121.8 4127.28,-121.8"></polygon>
+<text text-anchor="start" x="4130.28" y="-130" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4156.6,-121.8 4156.6,-144.6 4248.13,-144.6 4248.13,-121.8 4156.6,-121.8"></polygon>
+<text text-anchor="start" x="4159.6" y="-129" font-family="Times,serif" font-size="14.00">ObjectProperty</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_14&#45;&gt;b1_sk_5 -->
+<g id="edge9" class="edge">
+<title>b1_sk_14-&gt;b1_sk_5</title>
+<g id="a_edge9"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M4176.61,-117.9C4169.75,-102.01 4160.83,-81.37 4153.27,-63.86"></path>
+<polygon fill="#000000" stroke="#000000" points="4156.55,-62.61 4149.37,-54.82 4150.12,-65.39 4156.55,-62.61"></polygon>
+</a>
+</g>
+<g id="a_edge9-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="4183.7" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_14&#45;&gt;b1_sk_6 -->
+<g id="edge33" class="edge">
+<title>b1_sk_14-&gt;b1_sk_6</title>
+<g id="a_edge33"><a xlink:title="range">
+<path fill="none" stroke="#000000" d="M4224.54,-117.9C4249.04,-100.81 4281.41,-78.23 4307.62,-59.95"></path>
+<polygon fill="#000000" stroke="#000000" points="4309.53,-62.89 4315.72,-54.29 4305.52,-57.14 4309.53,-62.89"></polygon>
+</a>
+</g>
+<g id="a_edge33-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#range" xlink:title="range">
+<text text-anchor="middle" x="4306" y="-75.8" font-family="Times,serif" font-size="14.00">range</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_15 -->
+<g id="node16" class="node">
+<title>b1_sk_15</title>
+<g id="a_node16"><a xlink:href="http://example.org/coreScholar#hasVolumeNumber" xlink:title="http://example.org/coreScholar#hasVolumeNumber">
+<defs>
+<linearGradient id="l_15" gradientUnits="userSpaceOnUse" x1="2345" y1="-296.6" x2="2488.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_15)" stroke="none" points="2345,-285.2 2345,-308 2488.41,-308 2488.41,-285.2 2345,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="2345,-285.2 2345,-308 2488.41,-308 2488.41,-285.2 2345,-285.2"></polygon>
+<text text-anchor="start" x="2361.88" y="-292.4" font-family="Times,serif" font-size="14.00">hasVolumeNumber</text>
+<polygon fill="none" stroke="black" points="2345,-262.4 2345,-285.2 2383.66,-285.2 2383.66,-262.4 2345,-262.4"></polygon>
+<text text-anchor="start" x="2352.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2383.66,-262.4 2383.66,-285.2 2488.41,-285.2 2488.41,-262.4 2383.66,-262.4"></polygon>
+<text text-anchor="start" x="2386.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="2345,-239.6 2345,-262.4 2383.66,-262.4 2383.66,-239.6 2345,-239.6"></polygon>
+<text text-anchor="start" x="2348" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2383.66,-239.6 2383.66,-262.4 2488.41,-262.4 2488.41,-239.6 2383.66,-239.6"></polygon>
+<text text-anchor="start" x="2416.6" y="-246.8" font-family="Times,serif" font-size="14.00">integer</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_15&#45;&gt;b1_sk_0 -->
+<g id="edge10" class="edge">
+<title>b1_sk_15-&gt;b1_sk_0</title>
+<g id="a_edge10"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M2337.38,-238.29C2334.47,-237.34 2331.57,-236.43 2328.7,-235.6 2239.13,-209.53 2214.29,-212.28 2121.7,-200.8 1886.93,-171.69 1605.03,-154.62 1488.82,-148.35"></path>
+<polygon fill="#000000" stroke="#000000" points="1489.13,-144.87 1478.95,-147.83 1488.75,-151.86 1489.13,-144.87"></polygon>
+</a>
+</g>
+<g id="a_edge10-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="2275.58" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_16 -->
+<g id="node17" class="node">
+<title>b1_sk_16</title>
+<g id="a_node17"><a xlink:href="http://example.org/coreScholar#hasIssueNumber" xlink:title="http://example.org/coreScholar#hasIssueNumber">
+<defs>
+<linearGradient id="l_16" gradientUnits="userSpaceOnUse" x1="2522" y1="-296.6" x2="2665.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_16)" stroke="none" points="2522,-285.2 2522,-308 2665.41,-308 2665.41,-285.2 2522,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="2522,-285.2 2522,-308 2665.41,-308 2665.41,-285.2 2522,-285.2"></polygon>
+<text text-anchor="start" x="2547.05" y="-292.4" font-family="Times,serif" font-size="14.00">hasIssueNumber</text>
+<polygon fill="none" stroke="black" points="2522,-262.4 2522,-285.2 2560.66,-285.2 2560.66,-262.4 2522,-262.4"></polygon>
+<text text-anchor="start" x="2529.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2560.66,-262.4 2560.66,-285.2 2665.41,-285.2 2665.41,-262.4 2560.66,-262.4"></polygon>
+<text text-anchor="start" x="2563.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="2522,-239.6 2522,-262.4 2560.66,-262.4 2560.66,-239.6 2522,-239.6"></polygon>
+<text text-anchor="start" x="2525" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2560.66,-239.6 2560.66,-262.4 2665.41,-262.4 2665.41,-239.6 2560.66,-239.6"></polygon>
+<text text-anchor="start" x="2593.6" y="-246.8" font-family="Times,serif" font-size="14.00">integer</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_16&#45;&gt;b1_sk_0 -->
+<g id="edge11" class="edge">
+<title>b1_sk_16-&gt;b1_sk_0</title>
+<g id="a_edge11"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M2514.38,-238.3C2511.47,-237.34 2508.57,-236.44 2505.7,-235.6 2416.99,-209.7 2392.5,-211.49 2300.7,-200.8 1994.63,-165.16 1624.82,-151.24 1488.51,-147.08"></path>
+<polygon fill="#000000" stroke="#000000" points="1488.81,-143.58 1478.71,-146.78 1488.6,-150.58 1488.81,-143.58"></polygon>
+</a>
+</g>
+<g id="a_edge11-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="2453.32" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_17 -->
+<g id="node18" class="node">
+<title>b1_sk_17</title>
+<g id="a_node18"><a xlink:href="http://example.org/coreScholar#hasArticleNumber" xlink:title="http://example.org/coreScholar#hasArticleNumber">
+<defs>
+<linearGradient id="l_17" gradientUnits="userSpaceOnUse" x1="8" y1="-296.6" x2="151.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_17)" stroke="none" points="8,-285.2 8,-308 151.41,-308 151.41,-285.2 8,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="8,-285.2 8,-308 151.41,-308 151.41,-285.2 8,-285.2"></polygon>
+<text text-anchor="start" x="28" y="-292.4" font-family="Times,serif" font-size="14.00">hasArticleNumber</text>
+<polygon fill="none" stroke="black" points="8,-262.4 8,-285.2 46.66,-285.2 46.66,-262.4 8,-262.4"></polygon>
+<text text-anchor="start" x="15.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="46.66,-262.4 46.66,-285.2 151.41,-285.2 151.41,-262.4 46.66,-262.4"></polygon>
+<text text-anchor="start" x="49.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="8,-239.6 8,-262.4 46.66,-262.4 46.66,-239.6 8,-239.6"></polygon>
+<text text-anchor="start" x="11" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="46.66,-239.6 46.66,-262.4 151.41,-262.4 151.41,-239.6 46.66,-239.6"></polygon>
+<text text-anchor="start" x="79.6" y="-246.8" font-family="Times,serif" font-size="14.00">integer</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_17&#45;&gt;b1_sk_0 -->
+<g id="edge12" class="edge">
+<title>b1_sk_17-&gt;b1_sk_0</title>
+<g id="a_edge12"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M159.03,-238.3C161.94,-237.34 164.84,-236.44 167.7,-235.6 256.42,-209.7 280.85,-210.95 372.71,-200.8 757.62,-158.27 1224.72,-148.38 1380.93,-146.19"></path>
+<polygon fill="#000000" stroke="#000000" points="1380.6,-149.69 1390.55,-146.06 1380.51,-142.7 1380.6,-149.69"></polygon>
+</a>
+</g>
+<g id="a_edge12-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="393.71" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_18 -->
+<g id="node19" class="node">
+<title>b1_sk_18</title>
+<g id="a_node19"><a xlink:href="http://example.org/coreScholar#hasDOI" xlink:title="http://example.org/coreScholar#hasDOI">
+<defs>
+<linearGradient id="l_18" gradientUnits="userSpaceOnUse" x1="185" y1="-296.6" x2="328.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_18)" stroke="none" points="185,-285.2 185,-308 328.41,-308 328.41,-285.2 185,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="185,-285.2 185,-308 328.41,-308 328.41,-285.2 185,-285.2"></polygon>
+<text text-anchor="start" x="234.93" y="-292.4" font-family="Times,serif" font-size="14.00">hasDOI</text>
+<polygon fill="none" stroke="black" points="185,-262.4 185,-285.2 223.66,-285.2 223.66,-262.4 185,-262.4"></polygon>
+<text text-anchor="start" x="192.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="223.66,-262.4 223.66,-285.2 328.41,-285.2 328.41,-262.4 223.66,-262.4"></polygon>
+<text text-anchor="start" x="226.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="185,-239.6 185,-262.4 223.66,-262.4 223.66,-239.6 185,-239.6"></polygon>
+<text text-anchor="start" x="188" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="223.66,-239.6 223.66,-262.4 328.41,-262.4 328.41,-239.6 223.66,-239.6"></polygon>
+<text text-anchor="start" x="260.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_18&#45;&gt;b1_sk_0 -->
+<g id="edge13" class="edge">
+<title>b1_sk_18-&gt;b1_sk_0</title>
+<g id="a_edge13"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M336.03,-238.29C338.94,-237.34 341.84,-236.44 344.7,-235.6 433.85,-209.61 458.47,-211.44 550.71,-200.8 863.9,-164.67 1242.43,-151.01 1380.76,-147"></path>
+<polygon fill="#000000" stroke="#000000" points="1380.83,-150.5 1390.73,-146.71 1380.63,-143.5 1380.83,-150.5"></polygon>
+</a>
+</g>
+<g id="a_edge13-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="571.71" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_19 -->
+<g id="node20" class="node">
+<title>b1_sk_19</title>
+<g id="a_node20"><a xlink:href="http://example.org/coreScholar#associatedFieldOfStudy" xlink:title="http://example.org/coreScholar#associatedFieldOfStudy">
+<defs>
+<linearGradient id="l_19" gradientUnits="userSpaceOnUse" x1="362" y1="-296.6" x2="505.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_19)" stroke="none" points="362,-285.2 362,-308 505.41,-308 505.41,-285.2 362,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="362,-285.2 362,-308 505.41,-308 505.41,-285.2 362,-285.2"></polygon>
+<text text-anchor="start" x="366.82" y="-292.4" font-family="Times,serif" font-size="14.00">associatedFieldOfStudy</text>
+<polygon fill="none" stroke="black" points="362,-262.4 362,-285.2 400.66,-285.2 400.66,-262.4 362,-262.4"></polygon>
+<text text-anchor="start" x="369.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="400.66,-262.4 400.66,-285.2 505.41,-285.2 505.41,-262.4 400.66,-262.4"></polygon>
+<text text-anchor="start" x="403.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="362,-239.6 362,-262.4 400.66,-262.4 400.66,-239.6 362,-239.6"></polygon>
+<text text-anchor="start" x="365" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="400.66,-239.6 400.66,-262.4 505.41,-262.4 505.41,-239.6 400.66,-239.6"></polygon>
+<text text-anchor="start" x="437.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_19&#45;&gt;b1_sk_0 -->
+<g id="edge14" class="edge">
+<title>b1_sk_19-&gt;b1_sk_0</title>
+<g id="a_edge14"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M513.02,-238.28C515.94,-237.33 518.84,-236.43 521.7,-235.6 612.14,-209.35 637.24,-212.22 730.71,-200.8 972.43,-171.26 1262.88,-154.33 1380.91,-148.22"></path>
+<polygon fill="#000000" stroke="#000000" points="1380.8,-151.73 1390.61,-147.73 1380.44,-144.74 1380.8,-151.73"></polygon>
+</a>
+</g>
+<g id="a_edge14-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="751.71" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_20 -->
+<g id="node21" class="node">
+<title>b1_sk_20</title>
+<g id="a_node21"><a xlink:href="http://example.org/coreScholar#dateOfSubmission" xlink:title="http://example.org/coreScholar#dateOfSubmission">
+<defs>
+<linearGradient id="l_20" gradientUnits="userSpaceOnUse" x1="539" y1="-296.6" x2="682.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_20)" stroke="none" points="539,-285.2 539,-308 682.41,-308 682.41,-285.2 539,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="539,-285.2 539,-308 682.41,-308 682.41,-285.2 539,-285.2"></polygon>
+<text text-anchor="start" x="558.98" y="-292.4" font-family="Times,serif" font-size="14.00">dateOfSubmission</text>
+<polygon fill="none" stroke="black" points="539,-262.4 539,-285.2 577.66,-285.2 577.66,-262.4 539,-262.4"></polygon>
+<text text-anchor="start" x="546.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="577.66,-262.4 577.66,-285.2 682.41,-285.2 682.41,-262.4 577.66,-262.4"></polygon>
+<text text-anchor="start" x="580.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="539,-239.6 539,-262.4 577.66,-262.4 577.66,-239.6 539,-239.6"></polygon>
+<text text-anchor="start" x="542" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="577.66,-239.6 577.66,-262.4 682.41,-262.4 682.41,-239.6 577.66,-239.6"></polygon>
+<text text-anchor="start" x="618.38" y="-246.8" font-family="Times,serif" font-size="14.00">date</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_20&#45;&gt;b1_sk_0 -->
+<g id="edge15" class="edge">
+<title>b1_sk_20-&gt;b1_sk_0</title>
+<g id="a_edge15"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M690.03,-238.3C692.94,-237.34 695.84,-236.44 698.7,-235.6 946.2,-163.34 1256.94,-149.06 1380.47,-146.27"></path>
+<polygon fill="#000000" stroke="#000000" points="1380.39,-149.77 1390.32,-146.06 1380.25,-142.77 1380.39,-149.77"></polygon>
+</a>
+</g>
+<g id="a_edge15-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="857.2" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_21 -->
+<g id="node22" class="node">
+<title>b1_sk_21</title>
+<g id="a_node22"><a xlink:href="http://example.org/coreScholar#dateOfPost" xlink:title="http://example.org/coreScholar#dateOfPost">
+<defs>
+<linearGradient id="l_21" gradientUnits="userSpaceOnUse" x1="716" y1="-296.6" x2="859.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_21)" stroke="none" points="716,-285.2 716,-308 859.41,-308 859.41,-285.2 716,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="716,-285.2 716,-308 859.41,-308 859.41,-285.2 716,-285.2"></polygon>
+<text text-anchor="start" x="756.6" y="-292.4" font-family="Times,serif" font-size="14.00">dateOfPost</text>
+<polygon fill="none" stroke="black" points="716,-262.4 716,-285.2 754.66,-285.2 754.66,-262.4 716,-262.4"></polygon>
+<text text-anchor="start" x="723.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="754.66,-262.4 754.66,-285.2 859.41,-285.2 859.41,-262.4 754.66,-262.4"></polygon>
+<text text-anchor="start" x="757.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="716,-239.6 716,-262.4 754.66,-262.4 754.66,-239.6 716,-239.6"></polygon>
+<text text-anchor="start" x="719" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="754.66,-239.6 754.66,-262.4 859.41,-262.4 859.41,-239.6 754.66,-239.6"></polygon>
+<text text-anchor="start" x="795.38" y="-246.8" font-family="Times,serif" font-size="14.00">date</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_21&#45;&gt;b1_sk_0 -->
+<g id="edge16" class="edge">
+<title>b1_sk_21-&gt;b1_sk_0</title>
+<g id="a_edge16"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M867.04,-238.34C869.95,-237.37 872.84,-236.45 875.7,-235.6 1056.26,-181.8 1279.79,-158.11 1380.74,-149.6"></path>
+<polygon fill="#000000" stroke="#000000" points="1380.96,-153.1 1390.64,-148.79 1380.38,-146.12 1380.96,-153.1"></polygon>
+</a>
+</g>
+<g id="a_edge16-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1032.08" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_22 -->
+<g id="node23" class="node">
+<title>b1_sk_22</title>
+<g id="a_node23"><a xlink:href="http://example.org/coreScholar#dateOfPublication" xlink:title="http://example.org/coreScholar#dateOfPublication">
+<defs>
+<linearGradient id="l_22" gradientUnits="userSpaceOnUse" x1="893" y1="-296.6" x2="1036.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_22)" stroke="none" points="893,-285.2 893,-308 1036.41,-308 1036.41,-285.2 893,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="893,-285.2 893,-308 1036.41,-308 1036.41,-285.2 893,-285.2"></polygon>
+<text text-anchor="start" x="913.77" y="-292.4" font-family="Times,serif" font-size="14.00">dateOfPublication</text>
+<polygon fill="none" stroke="black" points="893,-262.4 893,-285.2 931.66,-285.2 931.66,-262.4 893,-262.4"></polygon>
+<text text-anchor="start" x="900.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="931.66,-262.4 931.66,-285.2 1036.41,-285.2 1036.41,-262.4 931.66,-262.4"></polygon>
+<text text-anchor="start" x="934.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="893,-239.6 893,-262.4 931.66,-262.4 931.66,-239.6 893,-239.6"></polygon>
+<text text-anchor="start" x="896" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="931.66,-239.6 931.66,-262.4 1036.41,-262.4 1036.41,-239.6 931.66,-239.6"></polygon>
+<text text-anchor="start" x="972.38" y="-246.8" font-family="Times,serif" font-size="14.00">date</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_22&#45;&gt;b1_sk_0 -->
+<g id="edge17" class="edge">
+<title>b1_sk_22-&gt;b1_sk_0</title>
+<g id="a_edge17"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1044.1,-238.53C1046.99,-237.51 1049.87,-236.53 1052.7,-235.6 1167.45,-198.13 1306.31,-169.42 1380.97,-155.29"></path>
+<polygon fill="#000000" stroke="#000000" points="1381.28,-158.79 1390.46,-153.51 1379.99,-151.91 1381.28,-158.79"></polygon>
+</a>
+</g>
+<g id="a_edge17-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1187.61" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_23 -->
+<g id="node24" class="node">
+<title>b1_sk_23</title>
+<g id="a_node24"><a xlink:href="http://example.org/coreScholar#publicationState" xlink:title="http://example.org/coreScholar#publicationState">
+<defs>
+<linearGradient id="l_23" gradientUnits="userSpaceOnUse" x1="1070" y1="-296.6" x2="1213.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_23)" stroke="none" points="1070,-285.2 1070,-308 1213.41,-308 1213.41,-285.2 1070,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1070,-285.2 1070,-308 1213.41,-308 1213.41,-285.2 1070,-285.2"></polygon>
+<text text-anchor="start" x="1096.21" y="-292.4" font-family="Times,serif" font-size="14.00">publicationState</text>
+<polygon fill="none" stroke="black" points="1070,-262.4 1070,-285.2 1108.66,-285.2 1108.66,-262.4 1070,-262.4"></polygon>
+<text text-anchor="start" x="1077.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1108.66,-262.4 1108.66,-285.2 1213.41,-285.2 1213.41,-262.4 1108.66,-262.4"></polygon>
+<text text-anchor="start" x="1111.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1070,-239.6 1070,-262.4 1108.66,-262.4 1108.66,-239.6 1070,-239.6"></polygon>
+<text text-anchor="start" x="1073" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="1108.66,-239.6 1108.66,-262.4 1213.41,-262.4 1213.41,-239.6 1108.66,-239.6"></polygon>
+<text text-anchor="start" x="1145.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_23&#45;&gt;b1_sk_0 -->
+<g id="edge18" class="edge">
+<title>b1_sk_23-&gt;b1_sk_0</title>
+<g id="a_edge18"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1221.38,-238.21C1272.37,-216.08 1337.1,-187.97 1381.81,-168.56"></path>
+<polygon fill="#000000" stroke="#000000" points="1382.99,-171.86 1390.77,-164.67 1380.21,-165.44 1382.99,-171.86"></polygon>
+</a>
+</g>
+<g id="a_edge18-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1326.74" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_24 -->
+<g id="node25" class="node">
+<title>b1_sk_24</title>
+<g id="a_node25"><a xlink:href="http://example.org/coreScholar#dateOfPublicationStateChange" xlink:title="http://example.org/coreScholar#dateOfPublicationStateChange">
+<defs>
+<linearGradient id="l_24" gradientUnits="userSpaceOnUse" x1="1247.39" y1="-296.6" x2="1426.01" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_24)" stroke="none" points="1247.39,-285.2 1247.39,-308 1426.01,-308 1426.01,-285.2 1247.39,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1247.39,-285.2 1247.39,-308 1426.01,-308 1426.01,-285.2 1247.39,-285.2"></polygon>
+<text text-anchor="start" x="1250.39" y="-292.4" font-family="Times,serif" font-size="14.00">dateOfPublicationStateChange</text>
+<polygon fill="none" stroke="black" points="1247.39,-262.4 1247.39,-285.2 1303.66,-285.2 1303.66,-262.4 1247.39,-262.4"></polygon>
+<text text-anchor="start" x="1263.87" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1303.66,-262.4 1303.66,-285.2 1426.01,-285.2 1426.01,-262.4 1303.66,-262.4"></polygon>
+<text text-anchor="start" x="1315.47" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1247.39,-239.6 1247.39,-262.4 1303.66,-262.4 1303.66,-239.6 1247.39,-239.6"></polygon>
+<text text-anchor="start" x="1259.2" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="1303.66,-239.6 1303.66,-262.4 1426.01,-262.4 1426.01,-239.6 1303.66,-239.6"></polygon>
+<text text-anchor="start" x="1353.18" y="-246.8" font-family="Times,serif" font-size="14.00">date</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_24&#45;&gt;b1_sk_0 -->
+<g id="edge19" class="edge">
+<title>b1_sk_24-&gt;b1_sk_0</title>
+<g id="a_edge19"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1365.31,-235.67C1378.76,-218.22 1394.69,-197.54 1407.9,-180.39"></path>
+<polygon fill="#000000" stroke="#000000" points="1410.67,-182.53 1414,-172.48 1405.12,-178.26 1410.67,-182.53"></polygon>
+</a>
+</g>
+<g id="a_edge19-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1412.57" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_25 -->
+<g id="node26" class="node">
+<title>b1_sk_25</title>
+<g id="a_node26"><a xlink:href="http://example.org/coreScholar#hasPublicationType" xlink:title="http://example.org/coreScholar#hasPublicationType">
+<defs>
+<linearGradient id="l_25" gradientUnits="userSpaceOnUse" x1="1460" y1="-296.6" x2="1603.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_25)" stroke="none" points="1460,-285.2 1460,-308 1603.41,-308 1603.41,-285.2 1460,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1460,-285.2 1460,-308 1603.41,-308 1603.41,-285.2 1460,-285.2"></polygon>
+<text text-anchor="start" x="1476.1" y="-292.4" font-family="Times,serif" font-size="14.00">hasPublicationType</text>
+<polygon fill="none" stroke="black" points="1460,-262.4 1460,-285.2 1498.66,-285.2 1498.66,-262.4 1460,-262.4"></polygon>
+<text text-anchor="start" x="1467.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1498.66,-262.4 1498.66,-285.2 1603.41,-285.2 1603.41,-262.4 1498.66,-262.4"></polygon>
+<text text-anchor="start" x="1501.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1460,-239.6 1460,-262.4 1498.66,-262.4 1498.66,-239.6 1460,-239.6"></polygon>
+<text text-anchor="start" x="1463" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="1498.66,-239.6 1498.66,-262.4 1603.41,-262.4 1603.41,-239.6 1498.66,-239.6"></polygon>
+<text text-anchor="start" x="1535.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_25&#45;&gt;b1_sk_0 -->
+<g id="edge20" class="edge">
+<title>b1_sk_25-&gt;b1_sk_0</title>
+<g id="a_edge20"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1503.39,-235.67C1490.08,-218.22 1474.31,-197.54 1461.24,-180.39"></path>
+<polygon fill="#000000" stroke="#000000" points="1464.05,-178.31 1455.2,-172.48 1458.48,-182.56 1464.05,-178.31"></polygon>
+</a>
+</g>
+<g id="a_edge20-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1510.01" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_26 -->
+<g id="node27" class="node">
+<title>b1_sk_26</title>
+<g id="a_node27"><a xlink:href="http://example.org/coreScholar#hasTitle" xlink:title="http://example.org/coreScholar#hasTitle">
+<defs>
+<linearGradient id="l_26" gradientUnits="userSpaceOnUse" x1="1637" y1="-296.6" x2="1780.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_26)" stroke="none" points="1637,-285.2 1637,-308 1780.41,-308 1780.41,-285.2 1637,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1637,-285.2 1637,-308 1780.41,-308 1780.41,-285.2 1637,-285.2"></polygon>
+<text text-anchor="start" x="1686.16" y="-292.4" font-family="Times,serif" font-size="14.00">hasTitle</text>
+<polygon fill="none" stroke="black" points="1637,-262.4 1637,-285.2 1675.66,-285.2 1675.66,-262.4 1637,-262.4"></polygon>
+<text text-anchor="start" x="1644.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1675.66,-262.4 1675.66,-285.2 1780.41,-285.2 1780.41,-262.4 1675.66,-262.4"></polygon>
+<text text-anchor="start" x="1678.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1637,-239.6 1637,-262.4 1675.66,-262.4 1675.66,-239.6 1637,-239.6"></polygon>
+<text text-anchor="start" x="1640" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="1675.66,-239.6 1675.66,-262.4 1780.41,-262.4 1780.41,-239.6 1675.66,-239.6"></polygon>
+<text text-anchor="start" x="1712.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_26&#45;&gt;b1_sk_0 -->
+<g id="edge21" class="edge">
+<title>b1_sk_26-&gt;b1_sk_0</title>
+<g id="a_edge21"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1629.08,-235.84C1583.68,-214.76 1528.02,-188.92 1487.92,-170.3"></path>
+<polygon fill="#000000" stroke="#000000" points="1489.47,-167.17 1478.93,-166.13 1486.53,-173.52 1489.47,-167.17"></polygon>
+</a>
+</g>
+<g id="a_edge21-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1609.11" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_27 -->
+<g id="node28" class="node">
+<title>b1_sk_27</title>
+<g id="a_node28"><a xlink:href="http://example.org/coreScholar#hasAbstract" xlink:title="http://example.org/coreScholar#hasAbstract">
+<defs>
+<linearGradient id="l_27" gradientUnits="userSpaceOnUse" x1="1814" y1="-296.6" x2="1957.41" y2="-296.6">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_27)" stroke="none" points="1814,-285.2 1814,-308 1957.41,-308 1957.41,-285.2 1814,-285.2"></polygon>
+<polygon fill="none" stroke="black" points="1814,-285.2 1814,-308 1957.41,-308 1957.41,-285.2 1814,-285.2"></polygon>
+<text text-anchor="start" x="1852.66" y="-292.4" font-family="Times,serif" font-size="14.00">hasAbstract</text>
+<polygon fill="none" stroke="black" points="1814,-262.4 1814,-285.2 1852.66,-285.2 1852.66,-262.4 1814,-262.4"></polygon>
+<text text-anchor="start" x="1821.67" y="-270.6" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="1852.66,-262.4 1852.66,-285.2 1957.41,-285.2 1957.41,-262.4 1852.66,-262.4"></polygon>
+<text text-anchor="start" x="1855.66" y="-269.6" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="1814,-239.6 1814,-262.4 1852.66,-262.4 1852.66,-239.6 1814,-239.6"></polygon>
+<text text-anchor="start" x="1817" y="-247.8" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="1852.66,-239.6 1852.66,-262.4 1957.41,-262.4 1957.41,-239.6 1852.66,-239.6"></polygon>
+<text text-anchor="start" x="1889.09" y="-246.8" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_27&#45;&gt;b1_sk_0 -->
+<g id="edge22" class="edge">
+<title>b1_sk_27-&gt;b1_sk_0</title>
+<g id="a_edge22"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M1806.29,-238.57C1803.41,-237.54 1800.54,-236.54 1797.7,-235.6 1689.97,-199.72 1560.01,-170.86 1488.48,-156.17"></path>
+<polygon fill="#000000" stroke="#000000" points="1489.5,-152.81 1479,-154.24 1488.1,-159.67 1489.5,-152.81"></polygon>
+</a>
+</g>
+<g id="a_edge22-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="1760.31" y="-205" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_28 -->
+<g id="node29" class="node">
+<title>b1_sk_28</title>
+<g id="a_node29"><a xlink:href="http://example.org/coreScholar#hasPhoneNumber" xlink:title="http://example.org/coreScholar#hasPhoneNumber">
+<defs>
+<linearGradient id="l_28" gradientUnits="userSpaceOnUse" x1="2954" y1="-167.4" x2="3097.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_28)" stroke="none" points="2954,-156 2954,-178.8 3097.41,-178.8 3097.41,-156 2954,-156"></polygon>
+<polygon fill="none" stroke="black" points="2954,-156 2954,-178.8 3097.41,-178.8 3097.41,-156 2954,-156"></polygon>
+<text text-anchor="start" x="2975.93" y="-163.2" font-family="Times,serif" font-size="14.00">hasPhoneNumber</text>
+<polygon fill="none" stroke="black" points="2954,-133.2 2954,-156 2992.66,-156 2992.66,-133.2 2954,-133.2"></polygon>
+<text text-anchor="start" x="2961.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="2992.66,-133.2 2992.66,-156 3097.41,-156 3097.41,-133.2 2992.66,-133.2"></polygon>
+<text text-anchor="start" x="2995.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="2954,-110.4 2954,-133.2 2992.66,-133.2 2992.66,-110.4 2954,-110.4"></polygon>
+<text text-anchor="start" x="2957" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="2992.66,-110.4 2992.66,-133.2 3097.41,-133.2 3097.41,-110.4 2992.66,-110.4"></polygon>
+<text text-anchor="start" x="3029.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_28&#45;&gt;b1_sk_2 -->
+<g id="edge23" class="edge">
+<title>b1_sk_28-&gt;b1_sk_2</title>
+<g id="a_edge23"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3016.41,-106.69C3015.47,-94.16 3017.26,-80.98 3025.71,-71.6 3049.93,-44.73 3286.41,-33.26 3393.49,-29.41"></path>
+<polygon fill="#000000" stroke="#000000" points="3393.58,-32.91 3403.45,-29.06 3393.34,-25.92 3393.58,-32.91"></polygon>
+</a>
+</g>
+<g id="a_edge23-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3046.71" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_29 -->
+<g id="node30" class="node">
+<title>b1_sk_29</title>
+<g id="a_node30"><a xlink:href="http://example.org/coreScholar#hasEmailAddress" xlink:title="http://example.org/coreScholar#hasEmailAddress">
+<defs>
+<linearGradient id="l_29" gradientUnits="userSpaceOnUse" x1="3286" y1="-167.4" x2="3429.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_29)" stroke="none" points="3286,-156 3286,-178.8 3429.41,-178.8 3429.41,-156 3286,-156"></polygon>
+<polygon fill="none" stroke="black" points="3286,-156 3286,-178.8 3429.41,-178.8 3429.41,-156 3286,-156"></polygon>
+<text text-anchor="start" x="3308.71" y="-163.2" font-family="Times,serif" font-size="14.00">hasEmailAddress</text>
+<polygon fill="none" stroke="black" points="3286,-133.2 3286,-156 3324.66,-156 3324.66,-133.2 3286,-133.2"></polygon>
+<text text-anchor="start" x="3293.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3324.66,-133.2 3324.66,-156 3429.41,-156 3429.41,-133.2 3324.66,-133.2"></polygon>
+<text text-anchor="start" x="3327.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="3286,-110.4 3286,-133.2 3324.66,-133.2 3324.66,-110.4 3286,-110.4"></polygon>
+<text text-anchor="start" x="3289" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="3324.66,-110.4 3324.66,-133.2 3429.41,-133.2 3429.41,-110.4 3324.66,-110.4"></polygon>
+<text text-anchor="start" x="3361.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_29&#45;&gt;b1_sk_2 -->
+<g id="edge24" class="edge">
+<title>b1_sk_29-&gt;b1_sk_2</title>
+<g id="a_edge24"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3385.79,-106.64C3396.6,-92.42 3408.89,-76.24 3419.52,-62.26"></path>
+<polygon fill="#000000" stroke="#000000" points="3422.05,-64.72 3425.31,-54.64 3416.47,-60.48 3422.05,-64.72"></polygon>
+</a>
+</g>
+<g id="a_edge24-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3433.17" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_30 -->
+<g id="node31" class="node">
+<title>b1_sk_30</title>
+<g id="a_node31"><a xlink:href="http://example.org/coreScholar#hasFirstName" xlink:title="http://example.org/coreScholar#hasFirstName">
+<defs>
+<linearGradient id="l_30" gradientUnits="userSpaceOnUse" x1="3463" y1="-167.4" x2="3606.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_30)" stroke="none" points="3463,-156 3463,-178.8 3606.41,-178.8 3606.41,-156 3463,-156"></polygon>
+<polygon fill="none" stroke="black" points="3463,-156 3463,-178.8 3606.41,-178.8 3606.41,-156 3463,-156"></polygon>
+<text text-anchor="start" x="3495.82" y="-163.2" font-family="Times,serif" font-size="14.00">hasFirstName</text>
+<polygon fill="none" stroke="black" points="3463,-133.2 3463,-156 3501.66,-156 3501.66,-133.2 3463,-133.2"></polygon>
+<text text-anchor="start" x="3470.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3501.66,-133.2 3501.66,-156 3606.41,-156 3606.41,-133.2 3501.66,-133.2"></polygon>
+<text text-anchor="start" x="3504.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="3463,-110.4 3463,-133.2 3501.66,-133.2 3501.66,-110.4 3463,-110.4"></polygon>
+<text text-anchor="start" x="3466" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="3501.66,-110.4 3501.66,-133.2 3606.41,-133.2 3606.41,-110.4 3501.66,-110.4"></polygon>
+<text text-anchor="start" x="3538.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_30&#45;&gt;b1_sk_2 -->
+<g id="edge25" class="edge">
+<title>b1_sk_30-&gt;b1_sk_2</title>
+<g id="a_edge25"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3506.3,-106.64C3495.37,-92.42 3482.93,-76.24 3472.19,-62.26"></path>
+<polygon fill="#000000" stroke="#000000" points="3475.19,-60.43 3466.33,-54.63 3469.64,-64.69 3475.19,-60.43"></polygon>
+</a>
+</g>
+<g id="a_edge25-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3511.2" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_31 -->
+<g id="node32" class="node">
+<title>b1_sk_31</title>
+<g id="a_node32"><a xlink:href="http://example.org/coreScholar#hasFamilyName" xlink:title="http://example.org/coreScholar#hasFamilyName">
+<defs>
+<linearGradient id="l_31" gradientUnits="userSpaceOnUse" x1="3640" y1="-167.4" x2="3783.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_31)" stroke="none" points="3640,-156 3640,-178.8 3783.41,-178.8 3783.41,-156 3640,-156"></polygon>
+<polygon fill="none" stroke="black" points="3640,-156 3640,-178.8 3783.41,-178.8 3783.41,-156 3640,-156"></polygon>
+<text text-anchor="start" x="3665.82" y="-163.2" font-family="Times,serif" font-size="14.00">hasFamilyName</text>
+<polygon fill="none" stroke="black" points="3640,-133.2 3640,-156 3678.66,-156 3678.66,-133.2 3640,-133.2"></polygon>
+<text text-anchor="start" x="3647.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="3678.66,-133.2 3678.66,-156 3783.41,-156 3783.41,-133.2 3678.66,-133.2"></polygon>
+<text text-anchor="start" x="3681.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="3640,-110.4 3640,-133.2 3678.66,-133.2 3678.66,-110.4 3640,-110.4"></polygon>
+<text text-anchor="start" x="3643" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="3678.66,-110.4 3678.66,-133.2 3783.41,-133.2 3783.41,-110.4 3678.66,-110.4"></polygon>
+<text text-anchor="start" x="3715.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_31&#45;&gt;b1_sk_2 -->
+<g id="edge26" class="edge">
+<title>b1_sk_31-&gt;b1_sk_2</title>
+<g id="a_edge26"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M3632.26,-109.01C3588.32,-89.88 3535.02,-66.68 3496.66,-49.98"></path>
+<polygon fill="#000000" stroke="#000000" points="3498.21,-46.84 3487.64,-46.06 3495.42,-53.26 3498.21,-46.84"></polygon>
+</a>
+</g>
+<g id="a_edge26-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="3599.7" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_32 -->
+<g id="node33" class="node">
+<title>b1_sk_32</title>
+<g id="a_node33"><a xlink:href="http://example.org/coreScholar#atState" xlink:title="http://example.org/coreScholar#atState">
+<defs>
+<linearGradient id="l_32" gradientUnits="userSpaceOnUse" x1="4282" y1="-167.4" x2="4425.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_32)" stroke="none" points="4282,-156 4282,-178.8 4425.41,-178.8 4425.41,-156 4282,-156"></polygon>
+<polygon fill="none" stroke="black" points="4282,-156 4282,-178.8 4425.41,-178.8 4425.41,-156 4282,-156"></polygon>
+<text text-anchor="start" x="4334.66" y="-163.2" font-family="Times,serif" font-size="14.00">atState</text>
+<polygon fill="none" stroke="black" points="4282,-133.2 4282,-156 4320.66,-156 4320.66,-133.2 4282,-133.2"></polygon>
+<text text-anchor="start" x="4289.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4320.66,-133.2 4320.66,-156 4425.41,-156 4425.41,-133.2 4320.66,-133.2"></polygon>
+<text text-anchor="start" x="4323.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="4282,-110.4 4282,-133.2 4320.66,-133.2 4320.66,-110.4 4282,-110.4"></polygon>
+<text text-anchor="start" x="4285" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="4320.66,-110.4 4320.66,-133.2 4425.41,-133.2 4425.41,-110.4 4320.66,-110.4"></polygon>
+<text text-anchor="start" x="4357.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_32&#45;&gt;b1_sk_6 -->
+<g id="edge27" class="edge">
+<title>b1_sk_32-&gt;b1_sk_6</title>
+<g id="a_edge27"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M4353.7,-106.64C4353.7,-93.23 4353.7,-78.08 4353.7,-64.68"></path>
+<polygon fill="#000000" stroke="#000000" points="4357.2,-64.94 4353.7,-54.94 4350.2,-64.94 4357.2,-64.94"></polygon>
+</a>
+</g>
+<g id="a_edge27-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="4374.7" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_33 -->
+<g id="node34" class="node">
+<title>b1_sk_33</title>
+<g id="a_node34"><a xlink:href="http://example.org/coreScholar#atCity" xlink:title="http://example.org/coreScholar#atCity">
+<defs>
+<linearGradient id="l_33" gradientUnits="userSpaceOnUse" x1="4459" y1="-167.4" x2="4602.41" y2="-167.4">
+<stop offset="0" style="stop-color:#7fc97f;stop-opacity:1.;"></stop>
+<stop offset="1" style="stop-color:#fdc086;stop-opacity:1.;"></stop>
+</linearGradient>
+</defs>
+<polygon fill="url(#l_33)" stroke="none" points="4459,-156 4459,-178.8 4602.41,-178.8 4602.41,-156 4459,-156"></polygon>
+<polygon fill="none" stroke="black" points="4459,-156 4459,-178.8 4602.41,-178.8 4602.41,-156 4459,-156"></polygon>
+<text text-anchor="start" x="4513.59" y="-163.2" font-family="Times,serif" font-size="14.00">atCity</text>
+<polygon fill="none" stroke="black" points="4459,-133.2 4459,-156 4497.66,-156 4497.66,-133.2 4459,-133.2"></polygon>
+<text text-anchor="start" x="4466.67" y="-141.4" font-family="Times,serif" font-style="italic" font-size="14.00">type</text>
+<polygon fill="none" stroke="black" points="4497.66,-133.2 4497.66,-156 4602.41,-156 4602.41,-133.2 4497.66,-133.2"></polygon>
+<text text-anchor="start" x="4500.66" y="-140.4" font-family="Times,serif" font-size="14.00">DatatypeProperty</text>
+<polygon fill="none" stroke="black" points="4459,-110.4 4459,-133.2 4497.66,-133.2 4497.66,-110.4 4459,-110.4"></polygon>
+<text text-anchor="start" x="4462" y="-118.6" font-family="Times,serif" font-style="italic" font-size="14.00">range</text>
+<polygon fill="none" stroke="black" points="4497.66,-110.4 4497.66,-133.2 4602.41,-133.2 4602.41,-110.4 4497.66,-110.4"></polygon>
+<text text-anchor="start" x="4534.09" y="-117.6" font-family="Times,serif" font-size="14.00">string</text>
+</a>
+</g>
+</g>
+<!-- b1_sk_33&#45;&gt;b1_sk_6 -->
+<g id="edge28" class="edge">
+<title>b1_sk_33-&gt;b1_sk_6</title>
+<g id="a_edge28"><a xlink:title="domain">
+<path fill="none" stroke="#000000" d="M4474.21,-106.64C4451.12,-91.54 4424.67,-74.23 4402.45,-59.69"></path>
+<polygon fill="#000000" stroke="#000000" points="4404.43,-56.81 4394.15,-54.26 4400.6,-62.66 4404.43,-56.81"></polygon>
+</a>
+</g>
+<g id="a_edge28-label"><a xlink:href="http://www.w3.org/2000/01/rdf-schema#domain" xlink:title="domain">
+<text text-anchor="middle" x="4463.2" y="-75.8" font-family="Times,serif" font-size="14.00">domain</text>
+</a>
+</g>
+</g>
+</g>
+</svg>

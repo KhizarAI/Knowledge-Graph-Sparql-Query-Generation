@@ -1,0 +1,54 @@
+KNOWLEDGE GRAPH SCHEMA
+======================
+
+NAMESPACE:
+PREFIX : <http://example.org/coreScholar#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+CLASSES (7 total):
+- Agent
+- Author (subclass of Role)
+- College
+- Department
+- Publication
+- Role
+- University
+
+OBJECT PROPERTIES (5 total):
+- collegeOf: College -> University
+- departmentOf: Department -> College
+- performsRole: Agent -> Role
+- submittedBy: Publication -> Author
+- worksInDepartment: Agent -> Department
+
+DATATYPE PROPERTIES:
+
+Agent properties (4 total):
+- hasEmailAddress: string
+- hasFamilyName: string
+- hasFirstName: string
+- hasPhoneNumber: string
+
+Author properties (1 total):
+- advisedBy: string
+
+Publication properties (15 total):
+- associatedFieldOfStudy: string
+- contributionBy: string
+- dateOfPost: date
+- dateOfPublication: date
+- dateOfPublicationStateChange: date
+- dateOfSubmission: date
+- hasAbstract: string
+- hasAdvisor: string
+- hasArticleNumber: integer
+- hasDOI: string
+- hasIssueNumber: integer
+- hasPublicationType: string
+- hasTitle: string
+- hasVolumeNumber: integer
+- publicationState: string
+
+University properties (2 total):
+- atCity: string
+- atState: string
