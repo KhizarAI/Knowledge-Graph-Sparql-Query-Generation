@@ -1,0 +1,23 @@
+id,complexity,question_type,question
+1,simple,lookup,What is the title of Publication30?
+2,simple,lookup,What is the DOI of Publication52?
+3,simple,filter,What fields of study is Publication62 associated with?
+4,simple,lookup,What is the publication state of Publication98?
+5,simple,filter,List all publications with the publication type 'article'.
+6,simple,filter,Which publications are in the 'Coastal' field of study?
+7,simple,date_filter,List publications that were published in 2016.
+8,simple,lookup,What is the volume number of Publication98?
+9,simple,lookup,What is the issue number of Publication52?
+10,simple,filter,Which publications have a DOI containing '10.1016'?
+11,complex,aggregation,How many publications are there in total?
+12,complex,aggregation,How many publications are associated with the 'Social media' field of study?
+13,complex,multi_hop,List all publications that were submitted by elisabeth_shook.
+14,complex,multi_hop,Find all publications that have more than 5 contributing authors.
+15,complex,multi_hop,Find publications with abstracts longer than 500 characters.
+16,complex,filter_aggregation,How many publications have a volume number greater than 50?
+17,complex,date_filter,List publications submitted between 2015 and 2016.
+18,complex,multi_hop,What are the titles of publications authored by Role_Author21?
+19,complex,aggregation_group,What are the top 5 most common fields of study in the dataset?
+20,complex,multi_hop_filter,Find publications in the 'Cannabis Legislation' field that were published after 2015.
+21,simple,lookup,What is the first name of Agent246?
+22,simple,lookup,What is the email address of Agent246?
